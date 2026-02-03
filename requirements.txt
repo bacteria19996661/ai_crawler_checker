@@ -1,0 +1,11 @@
+peewee>=3.16.0
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+selenium>=4.10.0
+lxml>=4.9.0
+
+# pip install -r requirements.txt
+
+# Установить драйвер для Selenium
+# Для Chrome: https://chromedriver.chromium.org/
+# Для Firefox: https://github.com/mozilla/geckodriver/releases
